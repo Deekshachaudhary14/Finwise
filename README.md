@@ -1,4 +1,4 @@
-# FinWise (phase 1)
+# FinWise 
 1. Create a Supabase project. Run `supabase/schema.sql` in the SQL Editor.
 2. Authentication > URL Configuration: set Site URL to http://localhost:5173. Keep "Confirm email" on.
 3. `cp .env.example .env`, then add the Project URL and anon (publishable) key. Never put the service_role or Claude key here.
